@@ -335,8 +335,8 @@ Multi-object tracking pipeline (**OpenCV, YOLO, DeepSORT, PyQt**) benchmarked on
 
 <div align="center">
 
-<!-- Uncomment the line below after running the 3D Contribution GitHub Action once -->
-<!-- <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D Night View Contributions" /> -->
+<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D Night View Contributions" />
+
 
 <img src="https://github-readme-stats.vercel.app/api?username=Gaganub&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" alt="GitHub Stats" width="49%" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gaganub&theme=tokyonight&hide_border=true&background=0D1117&stroke=0D1117&ring=00D9FF&fire=FF6D00&currStreakLabel=00D9FF" alt="GitHub Streak" width="49%" />
